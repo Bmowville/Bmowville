@@ -1,6 +1,6 @@
 # Bryan Mowrey
 
-I’m a Data Science graduate who builds practical data and backend systems designed to be run, inspected, and evaluated. My work focuses on SQL analytics, Python APIs, observability workflows, and reproducible project structure.
+I hold a degree in Data Science and build practical data and backend systems designed to be run, inspected, and evaluated. My work focuses on SQL analytics, Python APIs, observability workflows, and reproducible project structure.
 
 ## Featured Work
 
