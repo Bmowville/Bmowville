@@ -1,6 +1,6 @@
 # Bryan Mowrey
 
-I build practical data and backend projects that are meant to be opened, run, and inspected. The work here is focused on SQL analytics, Python APIs, observability workflows, and reproducible project structure.
+I’m a Data Science graduate who builds practical data and backend systems designed to be run, inspected, and evaluated. My work focuses on SQL analytics, Python APIs, observability workflows, and reproducible project structure.
 
 ## Featured Work
 
@@ -14,9 +14,12 @@ I build practical data and backend projects that are meant to be opened, run, an
 
 ### DataOps Observability API
 
-[Repository](https://github.com/Bmowville/dataops-observability-api) | [v0.2.1 release](https://github.com/Bmowville/dataops-observability-api/releases/tag/v0.2.1)
+[![CI](https://github.com/Bmowville/dataops-observability-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Bmowville/dataops-observability-api/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/Bmowville/dataops-observability-api?display_name=tag&sort=semver&label=release)](https://github.com/Bmowville/dataops-observability-api/releases/latest)
 
-A FastAPI operations layer for pipeline run tracking, data quality checks, webhook alerts, alert delivery audit history, Prometheus-style metrics, and a pipeline registry with owners, stale thresholds, and runbooks.
+[Repository](https://github.com/Bmowville/dataops-observability-api) | [v0.3.0 release](https://github.com/Bmowville/dataops-observability-api/releases/tag/v0.3.0)
+
+A FastAPI operations layer for pipeline run tracking, data quality checks, webhook alerts, Prometheus-style metrics, and a registry with owners, stale thresholds, and runbooks. The current release adds production API-key enforcement, PostgreSQL and non-root container validation, enforced test coverage, and versioned container delivery with an SBOM and build provenance.
 
 ![DataOps Operations Dashboard](https://raw.githubusercontent.com/Bmowville/dataops-observability-api/main/docs/assets/dataops-dashboard.png)
 
@@ -35,12 +38,12 @@ A FastAPI operations layer for pipeline run tracking, data quality checks, webho
 
 ## Project Entry Points
 1. Practice SQL analytics patterns: [SQL Mini Challenges project site](https://bmowville.github.io/sql-mini-challenges/)
-2. Inspect a Python API product: [DataOps Observability API v0.2.1](https://github.com/Bmowville/dataops-observability-api/releases/tag/v0.2.1)
+2. Inspect a Python API product: [DataOps Observability API v0.3.0](https://github.com/Bmowville/dataops-observability-api/releases/tag/v0.3.0)
 3. Review reproducible Python pipelines: [data-engineering-lab](https://github.com/Bmowville/data-engineering-lab)
 4. Open the full-stack app: [SignalBoard live deployment](https://flow-azure-beta.vercel.app)
 
 ## Tools I Use Often
-Python | FastAPI | SQLAlchemy | Alembic | SQL | pandas | TypeScript | Next.js | Prisma | SQLite | Postgres | Docker | GitHub Actions
+Python | FastAPI | SQLAlchemy | Alembic | SQL | pandas | TypeScript | Next.js | Prisma | SQLite | PostgreSQL | Docker | pytest | Ruff | GitHub Actions
 
 ## Contact
-LinkedIn: https://www.linkedin.com/in/bryan-mowrey/
+[LinkedIn](https://www.linkedin.com/in/bryan-mowrey/)
