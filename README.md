@@ -2,6 +2,8 @@
 
 I hold a degree in Data Science and build practical data and backend systems designed to be run, inspected, and evaluated. My work focuses on SQL analytics, Python APIs, data engineering, and production-minded delivery.
 
+[Portfolio](https://bmowville.github.io/) | [LinkedIn](https://www.linkedin.com/in/bryan-mowrey/)
+
 ## Featured Projects
 
 ### DataOps Observability API
@@ -34,7 +36,3 @@ A deployed FastAPI operations service for pipeline run tracking, data quality ch
 - Python services: FastAPI, SQLAlchemy, Alembic, pytest, and PostgreSQL
 - Delivery: Docker, GitHub Actions, Azure Container Apps, release automation, and observability
 - Full-stack development: TypeScript, Next.js, Prisma, and authentication
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/bryan-mowrey/)
