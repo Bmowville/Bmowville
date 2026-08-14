@@ -15,8 +15,7 @@ I hold a degree in Data Science and build practical data and backend systems des
 
 A deployed machine-learning system for estimating seven-day NYC 311 resolution risk from creation-time information. It combines chronological evaluation, leakage controls, model-integrity checks, human-review workflows, Entra application roles, least-privilege Neon audit storage, Azure Container Apps, Key Vault, Application Insights, and an immutable container release with SBOM and provenance.
 
-<img width="1488" height="1214" alt="image" src="https://github.com/user-attachments/assets/d9caa2cb-fc49-4da5-8548-d56e3ab9ff37" />
-
+<a href="https://github.com/Bmowville/civicops-ml"><img src="./assets/civicops-ml-showcase.svg" alt="CivicOps ML production architecture" width="100%"></a>
 
 ### DataOps Observability API
 
@@ -27,13 +26,15 @@ A deployed machine-learning system for estimating seven-day NYC 311 resolution r
 
 A deployed FastAPI operations service for pipeline run tracking, data quality checks, webhook alerts, metrics, and ownership metadata. The production release runs on Azure Container Apps with Neon PostgreSQL and includes API-key-protected writes, Alembic migrations, non-root containers, CI quality gates, an SBOM, and build provenance.
 
-<img src="https://raw.githubusercontent.com/Bmowville/dataops-observability-api/main/docs/assets/dataops-dashboard.png" alt="DataOps Operations Dashboard" width="760">
+<a href="https://github.com/Bmowville/dataops-observability-api"><img src="./assets/dataops-observability-showcase.svg" alt="DataOps Observability API operations architecture" width="100%"></a>
 
 ### SQL Mini Challenges
 
 [Live project site](https://bmowville.github.io/sql-mini-challenges/) | [Repository](https://github.com/Bmowville/sql-mini-challenges)
 
 40 runnable SQL analytics challenges with validation checks, learning paths, and browser-friendly challenge pages. The exercises cover cohorts, retention, window functions, revenue analysis, and data engineering SQL patterns.
+
+<a href="https://bmowville.github.io/sql-mini-challenges/"><img src="./assets/sql-mini-challenges-showcase.svg" alt="SQL Mini Challenges validated analytics practice" width="100%"></a>
 
 ## Additional Work
 

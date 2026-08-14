@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" role="img" aria-labelledby="title desc">
+  <title id="title">CivicOps ML production system</title>
+  <desc id="desc">Architecture card showing creation-time data, a verified model, human review, Entra roles, Neon audit storage, and Azure monitoring.</desc>
+  <defs>
+    <clipPath id="card">
+      <rect x="16" y="16" width="1208" height="528" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect x="16" y="16" width="1208" height="528" fill="#faf8f1"/>
+    <rect x="16" y="16" width="600" height="528" fill="#123b3b"/>
+  </g>
+  <rect x="16" y="16" width="1208" height="528" rx="24" fill="none" stroke="#d6d1c5" stroke-width="1.5"/>
+
+  <rect x="60" y="60" width="512" height="440" rx="18" fill="#071f1d" stroke="#2a5650"/>
+  <text x="96" y="112" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="1.2">CIVICOPS ML</text>
+  <circle cx="482" cy="106" r="7" fill="#63e6b5" opacity="0.22"/>
+  <circle cx="482" cy="106" r="3.5" fill="#63e6b5"/>
+  <text x="496" y="112" fill="#63e6b5" font-family="Arial, sans-serif" font-size="17" font-weight="700">Production</text>
+  <line x1="96" y1="136" x2="536" y2="136" stroke="#244844"/>
+  <text x="96" y="174" fill="#a6c9c4" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.1">SEVEN-DAY RESOLUTION-RISK REVIEW</text>
+
+  <rect x="96" y="196" width="440" height="64" rx="12" fill="#102d2a" stroke="#2c4c48"/>
+  <text x="116" y="234" fill="#63e6b5" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">01</text>
+  <text x="156" y="224" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="700">Creation-time data</text>
+  <text x="156" y="246" fill="#9bbdb8" font-family="Arial, sans-serif" font-size="15">Leakage-controlled contract</text>
+
+  <rect x="96" y="272" width="440" height="64" rx="12" fill="#102d2a" stroke="#2c4c48"/>
+  <text x="116" y="310" fill="#63e6b5" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">02</text>
+  <text x="156" y="300" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="700">Verified model</text>
+  <text x="156" y="322" fill="#9bbdb8" font-family="Arial, sans-serif" font-size="15">Chronological holdout</text>
+
+  <rect x="96" y="348" width="440" height="64" rx="12" fill="#102d2a" stroke="#2c4c48"/>
+  <text x="116" y="386" fill="#63e6b5" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">03</text>
+  <text x="156" y="376" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="700">Human review</text>
+  <text x="156" y="398" fill="#9bbdb8" font-family="Arial, sans-serif" font-size="15">Audited disposition</text>
+
+  <rect x="96" y="432" width="112" height="34" rx="17" fill="none" stroke="#1d665a"/>
+  <rect x="218" y="432" width="108" height="34" rx="17" fill="none" stroke="#1d665a"/>
+  <rect x="336" y="432" width="136" height="34" rx="17" fill="none" stroke="#1d665a"/>
+  <text x="152" y="454" text-anchor="middle" fill="#b9dad5" font-family="Arial, sans-serif" font-size="14">Entra roles</text>
+  <text x="272" y="454" text-anchor="middle" fill="#b9dad5" font-family="Arial, sans-serif" font-size="14">Neon audit</text>
+  <text x="404" y="454" text-anchor="middle" fill="#b9dad5" font-family="Arial, sans-serif" font-size="14">Azure Monitor</text>
+
+  <text x="680" y="92" fill="#008760" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.1">01 / PRODUCTION ML SYSTEM</text>
+  <text x="680" y="150" fill="#09262b" font-family="Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.8">CivicOps ML</text>
+  <text x="680" y="204" fill="#355055" font-family="Arial, sans-serif" font-size="21">
+    <tspan x="680" dy="0">Authenticated NYC 311 risk review with</tspan>
+    <tspan x="680" dy="31">chronological evaluation, leakage controls,</tspan>
+    <tspan x="680" dy="31">verified artifacts, human decisions, and</tspan>
+    <tspan x="680" dy="31">durable audit records.</tspan>
+  </text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#203b40">
+    <rect x="680" y="344" width="116" height="36" rx="18" fill="#fffdf8" stroke="#d5d0c4"/>
+    <text x="738" y="367" text-anchor="middle">scikit-learn</text>
+    <rect x="806" y="344" width="82" height="36" rx="18" fill="#fffdf8" stroke="#d5d0c4"/>
+    <text x="847" y="367" text-anchor="middle">FastAPI</text>
+    <rect x="898" y="344" width="104" height="36" rx="18" fill="#fffdf8" stroke="#d5d0c4"/>
+    <text x="950" y="367" text-anchor="middle">PostgreSQL</text>
+    <rect x="680" y="390" width="86" height="36" rx="18" fill="#fffdf8" stroke="#d5d0c4"/>
+    <text x="723" y="413" text-anchor="middle">Entra ID</text>
+    <rect x="776" y="390" width="72" height="36" rx="18" fill="#fffdf8" stroke="#d5d0c4"/>
+    <text x="812" y="413" text-anchor="middle">Azure</text>
+  </g>
+
+  <line x1="680" y1="466" x2="1168" y2="466" stroke="#ddd8cc"/>
+  <text x="680" y="501" fill="#09262b" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">PRODUCTION APP</text>
+  <text x="842" y="501" fill="#09262b" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">MODEL CARD</text>
+  <text x="984" y="501" fill="#09262b" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">SOURCE</text>
+</svg>
