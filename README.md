@@ -1,10 +1,19 @@
 # Bryan Mowrey
 
-I hold a degree in Data Science and build practical data and backend systems designed to be run, inspected, and evaluated. My work focuses on SQL analytics, Python APIs, data engineering, and production-minded delivery.
+I hold a degree in Data Science and build practical data and backend systems designed to be run, inspected, and evaluated. My work spans machine-learning evaluation, SQL analytics, Python APIs, data engineering, and production delivery.
 
 [Portfolio](https://bmowville.github.io/) | [LinkedIn](https://www.linkedin.com/in/bryan-mowrey/)
 
 ## Featured Projects
+
+### CivicOps ML
+
+[![Container release](https://github.com/Bmowville/civicops-ml/actions/workflows/container.yml/badge.svg?branch=main)](https://github.com/Bmowville/civicops-ml/actions/workflows/container.yml)
+[![Latest release](https://img.shields.io/github/v/release/Bmowville/civicops-ml?display_name=tag&sort=semver&label=release)](https://github.com/Bmowville/civicops-ml/releases/latest)
+
+[Production application](https://ca-civicops-ml-prod.wonderfultree-ff9c3d86.eastus2.azurecontainerapps.io) *(Entra role required)* | [Repository](https://github.com/Bmowville/civicops-ml) | [Model card](https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md) | [Latest release](https://github.com/Bmowville/civicops-ml/releases/latest)
+
+A deployed machine-learning system for estimating seven-day NYC 311 resolution risk from creation-time information. It combines chronological evaluation, leakage controls, model-integrity checks, human-review workflows, Entra application roles, least-privilege Neon audit storage, Azure Container Apps, Key Vault, Application Insights, and an immutable container release with SBOM and provenance.
 
 ### DataOps Observability API
 
@@ -32,7 +41,7 @@ A deployed FastAPI operations service for pipeline run tracking, data quality ch
 
 ## Technical Focus
 
-- Data and analytics: SQL, pandas, cohort analysis, retention, and data-quality workflows
+- Data science and analytics: chronological evaluation, leakage controls, calibration, drift analysis, SQL, and pandas
 - Python services: FastAPI, SQLAlchemy, Alembic, pytest, and PostgreSQL
 - Delivery: Docker, GitHub Actions, Azure Container Apps, release automation, and observability
 - Full-stack development: TypeScript, Next.js, Prisma, and authentication
