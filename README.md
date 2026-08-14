@@ -15,6 +15,9 @@ I hold a degree in Data Science and build practical data and backend systems des
 
 A deployed machine-learning system for estimating seven-day NYC 311 resolution risk from creation-time information. It combines chronological evaluation, leakage controls, model-integrity checks, human-review workflows, Entra application roles, least-privilege Neon audit storage, Azure Container Apps, Key Vault, Application Insights, and an immutable container release with SBOM and provenance.
 
+<img width="1488" height="1214" alt="image" src="https://github.com/user-attachments/assets/d9caa2cb-fc49-4da5-8548-d56e3ab9ff37" />
+
+
 ### DataOps Observability API
 
 [![CI](https://github.com/Bmowville/dataops-observability-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Bmowville/dataops-observability-api/actions/workflows/ci.yml)
