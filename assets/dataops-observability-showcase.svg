@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" role="img" aria-labelledby="title desc">
   <title id="title">DataOps Observability API architecture</title>
-  <desc id="desc">Operations card showing tracked pipeline runs, enforced quality checks, routed alerts, ownership, Neon storage, and Azure deployment.</desc>
+  <desc id="desc">Operations card showing tracked pipeline runs, enforced quality checks, routed alerts, ownership, durable Neon storage, and Vercel hosting.</desc>
   <defs>
     <clipPath id="card">
       <rect x="16" y="16" width="1208" height="528" rx="24"/>
@@ -17,7 +17,7 @@
   <text x="94" y="108" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="1">DATAOPS OBSERVABILITY</text>
   <circle cx="488" cy="102" r="7" fill="#79c7ff" opacity="0.2"/>
   <circle cx="488" cy="102" r="3.5" fill="#79c7ff"/>
-  <text x="502" y="108" fill="#79c7ff" font-family="Arial, sans-serif" font-size="17" font-weight="700">API</text>
+  <text x="502" y="108" fill="#79c7ff" font-family="Arial, sans-serif" font-size="17" font-weight="700">Live</text>
   <line x1="94" y1="132" x2="538" y2="132" stroke="#2a3952"/>
   <text x="94" y="168" fill="#aebbd0" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.1">PIPELINE OPERATIONS CONTROL PLANE</text>
 
@@ -54,7 +54,7 @@
   <text x="680" y="194" fill="#43526a" font-family="Arial, sans-serif" font-size="21">
     <tspan x="680" dy="0">Operations service for pipeline runs, quality</tspan>
     <tspan x="680" dy="31">checks, alerts, metrics, and ownership -</tspan>
-    <tspan x="680" dy="31">built with API security, durable storage,</tspan>
+    <tspan x="680" dy="31">deployed with API security, durable storage,</tspan>
     <tspan x="680" dy="31">and observable container releases.</tspan>
   </text>
 
@@ -68,11 +68,11 @@
     <rect x="680" y="380" width="78" height="36" rx="18" fill="#ffffff" stroke="#d2d7df"/>
     <text x="719" y="403" text-anchor="middle">Docker</text>
     <rect x="768" y="380" width="72" height="36" rx="18" fill="#ffffff" stroke="#d2d7df"/>
-    <text x="804" y="403" text-anchor="middle">Azure</text>
+    <text x="804" y="403" text-anchor="middle">Vercel</text>
   </g>
 
   <line x1="680" y1="466" x2="1168" y2="466" stroke="#d8dce3"/>
-  <text x="680" y="501" fill="#10233a" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">RUN LOCALLY</text>
+  <text x="680" y="501" fill="#10233a" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">LIVE DASHBOARD</text>
   <text x="860" y="501" fill="#10233a" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">API DOCS</text>
   <text x="980" y="501" fill="#10233a" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">SOURCE</text>
 </svg>

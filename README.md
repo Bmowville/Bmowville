@@ -6,7 +6,7 @@ I hold a degree in Data Science and build practical data and backend systems des
 
 ## Featured Projects
 
-Hosted access for CivicOps ML and DataOps is temporarily unavailable. Both repositories include local setup and validation instructions.
+Hosted access for CivicOps ML is temporarily unavailable. Its repository includes local setup and validation instructions.
 
 ### CivicOps ML
 
@@ -24,11 +24,11 @@ A machine-learning system for estimating seven-day NYC 311 resolution risk from 
 [![CI](https://github.com/Bmowville/dataops-observability-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Bmowville/dataops-observability-api/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/Bmowville/dataops-observability-api?display_name=tag&sort=semver&label=release)](https://github.com/Bmowville/dataops-observability-api/releases/latest)
 
-[Run locally](https://github.com/Bmowville/dataops-observability-api#quick-start) | [API reference](https://github.com/Bmowville/dataops-observability-api#api-surface) | [Repository](https://github.com/Bmowville/dataops-observability-api) | [Latest release](https://github.com/Bmowville/dataops-observability-api/releases/latest)
+[Live dashboard](https://dataops-observability-api.vercel.app/dashboard) | [API documentation](https://dataops-observability-api.vercel.app/docs) | [Repository](https://github.com/Bmowville/dataops-observability-api) | [Latest release](https://github.com/Bmowville/dataops-observability-api/releases/latest)
 
-A FastAPI operations service for pipeline run tracking, data quality checks, webhook alerts, metrics, and ownership metadata. It includes Azure Container Apps infrastructure, Neon PostgreSQL integration, API-key-protected writes, Alembic migrations, non-root containers, CI quality gates, an SBOM, and build provenance.
+A FastAPI operations service for pipeline run tracking, data quality checks, webhook alerts, metrics, and ownership metadata. It runs on Vercel with durable Neon PostgreSQL storage and API-key-protected writes. The repository includes Alembic migrations, non-root containers, Azure infrastructure, CI quality gates, an SBOM, and build provenance.
 
-<a href="https://github.com/Bmowville/dataops-observability-api"><img src="./assets/dataops-observability-showcase.svg" alt="DataOps Observability API operations architecture" width="100%"></a>
+<a href="https://dataops-observability-api.vercel.app/dashboard"><img src="./assets/dataops-observability-showcase.svg" alt="DataOps Observability API operations architecture" width="100%"></a>
 
 ### SQL Mini Challenges
 
