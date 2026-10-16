@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" role="img" aria-labelledby="title desc">
-  <title id="title">CivicOps ML production system</title>
+  <title id="title">CivicOps ML system architecture</title>
   <desc id="desc">Architecture card showing creation-time data, a verified model, human review, Entra roles, Neon audit storage, and Azure monitoring.</desc>
   <defs>
     <clipPath id="card">
@@ -17,7 +17,7 @@
   <text x="96" y="112" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="1.2">CIVICOPS ML</text>
   <circle cx="482" cy="106" r="7" fill="#63e6b5" opacity="0.22"/>
   <circle cx="482" cy="106" r="3.5" fill="#63e6b5"/>
-  <text x="496" y="112" fill="#63e6b5" font-family="Arial, sans-serif" font-size="17" font-weight="700">Production</text>
+  <text x="496" y="112" fill="#63e6b5" font-family="Arial, sans-serif" font-size="17" font-weight="700">Source</text>
   <line x1="96" y1="136" x2="536" y2="136" stroke="#244844"/>
   <text x="96" y="174" fill="#a6c9c4" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.1">SEVEN-DAY RESOLUTION-RISK REVIEW</text>
 
@@ -43,7 +43,7 @@
   <text x="272" y="454" text-anchor="middle" fill="#b9dad5" font-family="Arial, sans-serif" font-size="14">Neon audit</text>
   <text x="404" y="454" text-anchor="middle" fill="#b9dad5" font-family="Arial, sans-serif" font-size="14">Azure Monitor</text>
 
-  <text x="680" y="92" fill="#008760" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.1">01 / PRODUCTION ML SYSTEM</text>
+  <text x="680" y="92" fill="#008760" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.1">01 / MACHINE LEARNING SYSTEM</text>
   <text x="680" y="150" fill="#09262b" font-family="Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.8">CivicOps ML</text>
   <text x="680" y="204" fill="#355055" font-family="Arial, sans-serif" font-size="21">
     <tspan x="680" dy="0">Authenticated NYC 311 risk review with</tspan>
@@ -66,7 +66,7 @@
   </g>
 
   <line x1="680" y1="466" x2="1168" y2="466" stroke="#ddd8cc"/>
-  <text x="680" y="501" fill="#09262b" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">PRODUCTION APP</text>
+  <text x="680" y="501" fill="#09262b" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">LOCAL SETUP</text>
   <text x="842" y="501" fill="#09262b" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">MODEL CARD</text>
   <text x="984" y="501" fill="#09262b" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">SOURCE</text>
 </svg>

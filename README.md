@@ -6,14 +6,16 @@ I hold a degree in Data Science and build practical data and backend systems des
 
 ## Featured Projects
 
+Hosted access for CivicOps ML and DataOps is temporarily unavailable. Both repositories include local setup and validation instructions.
+
 ### CivicOps ML
 
 [![Container release](https://github.com/Bmowville/civicops-ml/actions/workflows/container.yml/badge.svg?branch=main)](https://github.com/Bmowville/civicops-ml/actions/workflows/container.yml)
 [![Latest release](https://img.shields.io/github/v/release/Bmowville/civicops-ml?display_name=tag&sort=semver&label=release)](https://github.com/Bmowville/civicops-ml/releases/latest)
 
-[Production application](https://ca-civicops-ml-prod.wonderfultree-ff9c3d86.eastus2.azurecontainerapps.io) *(Entra role required)* | [Repository](https://github.com/Bmowville/civicops-ml) | [Model card](https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md) | [Latest release](https://github.com/Bmowville/civicops-ml/releases/latest)
+[Local setup](https://github.com/Bmowville/civicops-ml#application-runtime) | [Repository](https://github.com/Bmowville/civicops-ml) | [Model card](https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md) | [Latest release](https://github.com/Bmowville/civicops-ml/releases/latest)
 
-A deployed machine-learning system for estimating seven-day NYC 311 resolution risk from creation-time information. It combines chronological evaluation, leakage controls, model-integrity checks, human-review workflows, Entra application roles, least-privilege Neon audit storage, Azure Container Apps, Key Vault, Application Insights, and an immutable container release with SBOM and provenance.
+A machine-learning system for estimating seven-day NYC 311 resolution risk from creation-time information. It combines chronological evaluation, leakage controls, model-integrity checks, human-review workflows, Entra application roles, least-privilege Neon audit storage, Azure Container Apps infrastructure, Key Vault, Application Insights, and an immutable container release with SBOM and provenance.
 
 <a href="https://github.com/Bmowville/civicops-ml"><img src="./assets/civicops-ml-showcase.svg" alt="CivicOps ML production architecture" width="100%"></a>
 
@@ -22,9 +24,9 @@ A deployed machine-learning system for estimating seven-day NYC 311 resolution r
 [![CI](https://github.com/Bmowville/dataops-observability-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Bmowville/dataops-observability-api/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/Bmowville/dataops-observability-api?display_name=tag&sort=semver&label=release)](https://github.com/Bmowville/dataops-observability-api/releases/latest)
 
-[Live dashboard](https://ca-dataops-api-prod.wonderfultree-ff9c3d86.eastus2.azurecontainerapps.io/dashboard) | [API documentation](https://ca-dataops-api-prod.wonderfultree-ff9c3d86.eastus2.azurecontainerapps.io/docs) | [Repository](https://github.com/Bmowville/dataops-observability-api) | [Latest release](https://github.com/Bmowville/dataops-observability-api/releases/latest)
+[Run locally](https://github.com/Bmowville/dataops-observability-api#quick-start) | [API reference](https://github.com/Bmowville/dataops-observability-api#api-surface) | [Repository](https://github.com/Bmowville/dataops-observability-api) | [Latest release](https://github.com/Bmowville/dataops-observability-api/releases/latest)
 
-A deployed FastAPI operations service for pipeline run tracking, data quality checks, webhook alerts, metrics, and ownership metadata. The production release runs on Azure Container Apps with Neon PostgreSQL and includes API-key-protected writes, Alembic migrations, non-root containers, CI quality gates, an SBOM, and build provenance.
+A FastAPI operations service for pipeline run tracking, data quality checks, webhook alerts, metrics, and ownership metadata. It includes Azure Container Apps infrastructure, Neon PostgreSQL integration, API-key-protected writes, Alembic migrations, non-root containers, CI quality gates, an SBOM, and build provenance.
 
 <a href="https://github.com/Bmowville/dataops-observability-api"><img src="./assets/dataops-observability-showcase.svg" alt="DataOps Observability API operations architecture" width="100%"></a>
 
