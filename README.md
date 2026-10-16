@@ -6,18 +6,18 @@ I hold a degree in Data Science and build practical data and backend systems des
 
 ## Featured Projects
 
-Hosted access for CivicOps ML is temporarily unavailable. Its repository includes local setup and validation instructions.
-
 ### CivicOps ML
 
 [![Container release](https://github.com/Bmowville/civicops-ml/actions/workflows/container.yml/badge.svg?branch=main)](https://github.com/Bmowville/civicops-ml/actions/workflows/container.yml)
 [![Latest release](https://img.shields.io/github/v/release/Bmowville/civicops-ml?display_name=tag&sort=semver&label=release)](https://github.com/Bmowville/civicops-ml/releases/latest)
 
-[Local setup](https://github.com/Bmowville/civicops-ml#application-runtime) | [Repository](https://github.com/Bmowville/civicops-ml) | [Model card](https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md) | [Latest release](https://github.com/Bmowville/civicops-ml/releases/latest)
+[Open app](https://civicops-ml.vercel.app/) | [Repository](https://github.com/Bmowville/civicops-ml) | [Model card](https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md) | [Latest release](https://github.com/Bmowville/civicops-ml/releases/latest)
 
-A machine-learning system for estimating seven-day NYC 311 resolution risk from creation-time information. It combines chronological evaluation, leakage controls, model-integrity checks, human-review workflows, Entra application roles, least-privilege Neon audit storage, Azure Container Apps infrastructure, Key Vault, Application Insights, and an immutable container release with SBOM and provenance.
+A machine-learning system for estimating seven-day NYC 311 resolution risk from creation-time information. It combines chronological evaluation, leakage controls, verified artifacts, human-review workflows, Entra application roles, append-only Neon audit storage, shared rate limits, and scheduled model monitoring. The app runs on Vercel, with container releases, SBOM, provenance, and alternative Azure infrastructure included in the repository.
 
-<a href="https://github.com/Bmowville/civicops-ml"><img src="./assets/civicops-ml-showcase.svg" alt="CivicOps ML production architecture" width="100%"></a>
+The review console requires Microsoft Entra sign-in and an assigned application role. The model card and source are public.
+
+<a href="https://civicops-ml.vercel.app/"><img src="./assets/civicops-ml-showcase.svg" alt="CivicOps ML production architecture" width="100%"></a>
 
 ### DataOps Observability API
 
