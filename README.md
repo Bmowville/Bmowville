@@ -1,6 +1,8 @@
 # Bryan Mowrey
 
-I hold a degree in Data Science and build practical data and backend systems designed to be run, inspected, and evaluated. My work spans machine-learning evaluation, SQL analytics, Python APIs, data engineering, and production delivery.
+I am a senior data scientist and software engineer. I build predictive software, data pipelines, and applications, lead projects through testing and deployment, and train data scientists and junior colleagues. As a Mercor code reviewer and super reviewer, I also check code, tests, and technical answers against the source.
+
+My work includes Python and SQL applications, forecasting, A/B testing, model deployment, and data integration with BigQuery, Snowflake, Databricks, and REST APIs. I hold a master's degree in Data Science. The public projects below include source code, tests, model results, and live applications.
 
 [Portfolio](https://bmowville.github.io/) | [LinkedIn](https://www.linkedin.com/in/bryan-mowrey/)
 
