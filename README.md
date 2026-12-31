@@ -4,9 +4,9 @@ I use Python and SQL quite a bit. I've also been writing proofs in [Lean](https:
 
 ## New York City 311 requests
 
-I wanted to see how well I could predict which [311 requests](https://github.com/Bmowville/civicops-ml) would take more than a week to close. The model only used information available when the request came in.
+I tested a model on 136,083 [311 service requests](https://github.com/Bmowville/civicops-ml). Using only the details available when each request came in, the model flagged the 10% most likely to stay open longer than a week.
 
-I tested it on 136,083 requests. If you only look at the top 10%, that's 13,609 requests to review. There were 26,679 delays, so even a perfect model would miss at least 13,070 of them. Mine missed 16,077.
+Overall, **about 1 in 5** requests stayed open that long. Among the requests the model flagged, it was **nearly 4 in 5**.
 
 [See the results](https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md) or [check the numbers in Lean](https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean).
 
