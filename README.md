@@ -23,6 +23,8 @@ I'm a senior data scientist and software engineer. I build and test predictive m
 
 CivicOps estimates which New York City 311 requests will take more than a week to close. In a test of 136,083 requests, 77.9% of the highest scoring tenth took longer than a week, compared with 19.6% overall. That group included 39.7% of all delays.
 
+Even a perfect ranking would have missed at least 13,070 delays with that many review slots. The model missed 16,077. [The Lean proof](https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean) checks the difference against the published counts and rounded rates.
+
 [Read the results](https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md) | [Source](https://github.com/Bmowville/civicops-ml) | [Model card](https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md) | [Review console (sign-in required)](https://civicops-ml.vercel.app/)
 
 <a href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md"><img src="./assets/civicops-ml-showcase.svg" alt="CivicOps ML production architecture" width="100%"></a>
@@ -49,4 +51,5 @@ There are 40 problems with data, queries and tests. [Inventory stockout risk](ht
 ## More projects
 
 - [Data Engineering Lab](https://github.com/Bmowville/data-engineering-lab) reads public data, checks it and loads it into SQLite for analysis.
-- [SignalBoard](https://github.com/Bmowville/flow) tracks tasks and activity across team workspaces. [Open the app](https://flow-azure-beta.vercel.app/)
+- [SignalBoard](https://github.com/Bmowville/flow) calculates task counts and scheduled focus time from saved workspace records. [Open the app](https://flow-azure-beta.vercel.app/)
+- [Outpost Builder](https://github.com/Bmowville/outpostbuilder-godot) is a playable Godot prototype. Build generators, unlock an extractor and start mining. [Gameplay test](https://github.com/Bmowville/outpostbuilder-godot/blob/main/tests/gameplay.gd)
