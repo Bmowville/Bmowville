@@ -1,27 +1,27 @@
 # Bryan Mowrey
 
-[311 results](https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md) | [Lean proof](https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean) | [Rocq sorting proof](https://github.com/Bmowville/rocq-proofs/blob/main/StableSort.v) | [Run SQL](https://bmowville.github.io/sql-mini-challenges/challenge.html?id=038_inventory_stockout_risk)
+I use Python and SQL quite a bit. I've also been writing proofs in [Lean](https://github.com/Bmowville/lean-prediction-proofs) and [Rocq (Coq)](https://github.com/Bmowville/rocq-proofs).
 
-## How many delays could a review team catch?
+## New York City 311 requests
 
-I tested [CivicOps ML](https://github.com/Bmowville/civicops-ml) on 136,083 New York City 311 requests. Of the 13,609 requests the model ranked highest, 77.9% took more than a week to close. Across the full sample, 19.6% took that long.
+I wanted to see how well I could predict which [311 requests](https://github.com/Bmowville/civicops-ml) would take more than a week to close. The model only used information available when the request came in.
 
-That left 16,077 delays outside the review list. Even a perfect ranking would have missed 13,070 with the same number of slots. [See the monthly results](https://bmowville.github.io/#work) or [check the calculation in Lean](https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean).
+I tested it on 136,083 requests. If you only look at the top 10%, that's 13,609 requests to review. There were 26,679 delays, so even a perfect model would miss at least 13,070 of them. Mine missed 16,077.
 
-## Formal mathematics
+[See the results](https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md) or [check the numbers in Lean](https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean).
 
-- [Lean 4 and Mathlib](https://github.com/Bmowville/lean-prediction-proofs) - When is the best fit line unique? [Explanation](https://github.com/Bmowville/lean-prediction-proofs/blob/main/Proof.md) | [Proof](https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/LeastSquares.lean)
-- [Rocq (Coq)](https://github.com/Bmowville/rocq-proofs) - [Stable sorting](https://github.com/Bmowville/rocq-proofs/blob/main/StableSort.v), [Euclid's algorithm](https://github.com/Bmowville/rocq-proofs/blob/main/Euclid.v) and [sums](https://github.com/Bmowville/rocq-proofs/blob/main/Sums.v).
+## A few other projects
 
-## Try a project
+- I used flight delays to explain [when there's only one best fit line](https://github.com/Bmowville/lean-prediction-proofs/blob/main/Proof.md). In Rocq, I [checked what happens when two records tie](https://github.com/Bmowville/rocq-proofs/blob/main/StableSort.v) during a sort.
+- You can [try 40 SQL problems](https://bmowville.github.io/sql-mini-challenges/#challenge-finder) in your browser. The [inventory problem](https://bmowville.github.io/sql-mini-challenges/challenge.html?id=038_inventory_stockout_risk) uses a week of sales to see which products are running low.
+- My [weather job](https://github.com/Bmowville/data-engineering-lab/actions/workflows/weather.yml) collects readings from four cities every six hours. [DataOps](https://dataops-observability-api.vercel.app/dashboard) shows whether the job ran and which checks passed.
+- [SignalBoard](https://flow-azure-beta.vercel.app/) keeps track of tasks and time set aside for them. The demo is shared.
+- I also built [Outpost Builder](https://bmowville.github.io/outpostbuilder-godot/) in Godot. You'll need a keyboard and mouse. [Here are the controls](https://github.com/Bmowville/outpostbuilder-godot#controls).
 
-- [Run a SQL query](https://bmowville.github.io/sql-mini-challenges/challenge.html?id=038_inventory_stockout_risk) to see which products could run out. [Browse all 40 challenges](https://bmowville.github.io/sql-mini-challenges/#challenge-finder).
-- [Check the weather pipeline](https://dataops-observability-api.vercel.app/dashboard). [Data Engineering Lab](https://github.com/Bmowville/data-engineering-lab/actions/workflows/weather.yml) collects readings for four cities every six hours. [DataOps](https://github.com/Bmowville/dataops-observability-api) tracks the runs and data checks.
-- [Open SignalBoard](https://flow-azure-beta.vercel.app/) to explore tasks and scheduled work in a shared demo. [Source](https://github.com/Bmowville/flow)
-- [Play Outpost Builder](https://bmowville.github.io/outpostbuilder-godot/) with a keyboard and mouse. Build generators and mine the green patches. [Controls](https://github.com/Bmowville/outpostbuilder-godot#controls)
+[Portfolio](https://bmowville.github.io/) | [LinkedIn](https://www.linkedin.com/in/bryan-mowrey/)
 
 <details>
-<summary>Project diagrams, code and build history</summary>
+<summary>Diagrams, code and test results</summary>
 
 [Model details](https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md) | [Review console (sign-in required)](https://civicops-ml.vercel.app/) | [DataOps API](https://dataops-observability-api.vercel.app/docs) | [SQL source](https://github.com/Bmowville/sql-mini-challenges)
 
@@ -42,5 +42,3 @@ That left 16,077 delays outside the review list. Even a perfect ranking would ha
 <a href="https://bmowville.github.io/sql-mini-challenges/"><img src="./assets/sql-mini-challenges-showcase.svg" alt="SQL Mini Challenges validated analytics practice" width="100%"></a>
 
 </details>
-
-[Portfolio](https://bmowville.github.io/) | [LinkedIn](https://www.linkedin.com/in/bryan-mowrey/)
